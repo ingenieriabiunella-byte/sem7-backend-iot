@@ -38,7 +38,7 @@ ORIGENES_REACT = [
 ]
 
 app = FastAPI(
-    title="Estación Meteorológica IoT — SEM6",
+    title="Estación Meteorológica IoT — SEM7",
     description=(
         "Backend con FastAPI + MySQL. Lecturas públicas para el dashboard React "
         "(sin JWT); creación y actualización protegidas con JWT por dispositivo."
